@@ -1,7 +1,7 @@
 # Best Practices · Registerdaten mit Claude richtig lesen und darstellen
 
 > English: the house rules for presenting Austrian Firmenbuch and German Handelsregister data that the
-> MCP server at `mcp.agentic-firmenbuch.at` serves. The skill `datenregeln` is the short form Claude
+> MCP server at `mcp.longlistdata.com` serves. The skill `datenregeln` is the short form Claude
 > loads automatically; this file carries the reasoning and the exact field names.
 
 Diese Regeln gelten für jede Antwort, Tabelle und Grafik, die Zahlen aus dem Firmenbuch-MCP-Server

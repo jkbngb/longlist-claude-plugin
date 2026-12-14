@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "firmenbuch": {
+    "longlist": {
       "type": "http",
-      "url": "https://mcp.agentic-firmenbuch.at/mcp"
+      "url": "https://mcp.longlistdata.com/mcp"
     }
   }
 }
