@@ -1,9 +1,9 @@
 # Longlist für Claude (Plugin)
 
-> English: Longlist (https://www.longlistdata.com) brings the official Austrian company register (Firmenbuch) and the German commercial register (Handelsregister) into Claude, via the MCP server at `mcp.agentic-firmenbuch.at`, with fourteen German skills: nine workflows (screen, deep-dive, peers, person search, watch, CSV, research into Excel, succession screening, market-segment overview) and five output formats (standardised company card, multi-year balance-sheet table, key-figure chart from a fixed template, sector comparison, data rules), plus `BEST_PRACTICES.md`. The product and its users are German-speaking, so this README is in German.
+> English: Longlist (https://www.longlistdata.com) brings the official Austrian company register (Firmenbuch) and the German commercial register (Handelsregister) into Claude, via the MCP server at `mcp.longlistdata.com`, with fourteen German skills: nine workflows (screen, deep-dive, peers, person search, watch, CSV, research into Excel, succession screening, market-segment overview) and five output formats (standardised company card, multi-year balance-sheet table, key-figure chart from a fixed template, sector comparison, data rules), plus `BEST_PRACTICES.md`. The product and its users are German-speaking, so this README is in German.
 
 Dieses Plugin von **Longlist** verbindet Claude mit dem **österreichischen Firmenbuch** und dem **deutschen
-Handelsregister** über den MCP-Server `https://mcp.agentic-firmenbuch.at/mcp` und bringt vierzehn
+Handelsregister** über den MCP-Server `https://mcp.longlistdata.com/mcp` und bringt vierzehn
 deutsche Skills mit: neun Arbeitsabläufe, die Claude zeigen, welche Werkzeuge in welcher
 Reihenfolge zu verwenden sind, und fünf Ausgabeformate, die jede Antwort gleich aufbauen, damit
 sie überfliegbar und zwischen Firmen und Ländern vergleichbar ist.
@@ -94,7 +94,7 @@ https://www.longlistdata.com/preise.html
 ## Daten und Datenschutz
 
 Das Plugin enthält keinen Code, der auf dem Rechner läuft, und keine Daten. Es sendet die Anfragen
-von Claude (Suchbegriffe, Filter, Firmen-IDs) ausschließlich an `mcp.agentic-firmenbuch.at`; die
+von Claude (Suchbegriffe, Filter, Firmen-IDs) ausschließlich an `mcp.longlistdata.com`; die
 Anmeldung läuft per OAuth über dieselbe Adresse. Datenschutzerklärung:
 https://www.longlistdata.com/datenschutz.html
 
