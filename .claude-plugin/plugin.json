@@ -1,0 +1,27 @@
+{
+  "name": "longlist",
+  "displayName": "Longlist",
+  "version": "1.2.1",
+  "description": "Longlist: österreichisches Firmenbuch und deutsches Handelsregister für KI-Agenten, mit Stammdaten, Bilanzen und Kennzahlen",
+  "author": {
+    "name": "Longlist",
+    "email": "support@longlistdata.com",
+    "url": "https://www.longlistdata.com"
+  },
+  "homepage": "https://www.longlistdata.com/cowork.html",
+  "repository": "https://github.com/jkbngb/longlist-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "firmenbuch",
+    "handelsregister",
+    "austria",
+    "germany",
+    "company-data",
+    "bilanz",
+    "jahresabschluss",
+    "nace",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.longlistdata.com/datenschutz.html"
+}
